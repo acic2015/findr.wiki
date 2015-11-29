@@ -2,7 +2,7 @@
 Goal:
 
 
-1. Quick Start Guide
+[1. Quick Start Guide] (quickstart)
 1. Installation
 1. Examples
 1. FAQ
