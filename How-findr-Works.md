@@ -1,7 +1,7 @@
 # How findr Works
 
-### run_findr.py
+## run_findr.py
 
 ### findrlib.py
 
-### Sample.cfg
+#### Sample.cfg
