@@ -1,6 +1,6 @@
 # How findr Works
 
-##### sample.cfg
+#### sample.cfg
 
 The sample.cfg file defines all the variables used in run_findr.py and findr_lib (variables are in _italics_):
 Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/src>
@@ -16,7 +16,7 @@ Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/src>
 - _smooth_window_: the number of images to normalize in each iteration (defined as 20)
 - _science_norms_: defined as all_sci_median_norms.dat (contains the normalization of the science images)
 
-##### run_findr.py
+#### run_findr.py
 
 Necessary library and python script imports:
 - sys
@@ -27,7 +27,7 @@ Necessary library and python script imports:
 - astropy.io.fits
 - findr_lib
 
-##### findr_lib.py
+#### findr_lib.py
 
 Necessary library imports:
 - os: path, system
