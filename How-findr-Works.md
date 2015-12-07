@@ -27,23 +27,25 @@ Necessary library and python script imports:
 - astropy.io.fits
 - findr_lib
 
-1. Gets the path and cfg file name from passed args
-2. Reads config_vals into findr_lib from file name
-3. Gets files in dir if they are .fits
-4. Gets fieldnames from first fits file
-5. Setups multiprocessing pool
-6. Asynchronously gathers metadata
-7. Generates tsv of metadata
-8. Makes dictionary from list of all metadata
-9. Creates json from list of metadata if config is set to allow
-10.
-1. 
-11. Sorts metadata into dictionary of list based on VIMTYPE
-12. Removes science files from metadata dictionary if AOLOOPST is OPEN
-13. Runs darkmaster
-14. Runs subtractAndCenter
-15. TODO Klip-reduce
-16. Returns a dictionary of lists of good filenames sorted by type
+1. If the files does not exists.
+      - Gets the path and cfg file name from passed args
+      - Reads config_vals into findr_lib from file name
+2. If no .json and .tsv file
+      - Gets files in dir if they are .fits
+      - Gets fieldnames from first fits file
+      - Setups multiprocessing pool
+      - Asynchronously gathers metadata
+      - Generates tsv of metadata
+      - Makes dictionary from list of all metadata
+      - Creates json from list of metadata if config is set to allow
+3. If .json and .tsv files exists
+      - Reads in data from .json files
+4. Sorts metadata into dictionary of lists based on VIMTYPE
+5. Removes science files from metadata dictionary if AOLOOPST is OPEN
+6. Runs darkmaster
+7. Runs subtractAndCenter
+8. TODO Klip-reduce
+9. Returns a dictionary of lists of good filenames sorted by type
 
 #### findr_lib.py
 
