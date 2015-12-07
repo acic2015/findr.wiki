@@ -14,14 +14,13 @@ Necessary library and python script imports:
 ##### findr_lib.py
 
 Necessary library imports:
-- os
--- path
--- system
+- os: path, system
 - csv
 - json
 - numpy
 - datetime
 - time
 - astropy.io,fits
+
 ##### sample.cfg
 
