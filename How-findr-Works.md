@@ -2,6 +2,6 @@
 
 ##### run_findr.py
 
-##### findrlib.py
+##### findr_lib.py
 
 ##### Sample.cfg
