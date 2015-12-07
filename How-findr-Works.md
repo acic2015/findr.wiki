@@ -2,7 +2,7 @@
 
 ##### run_findr.py
 
-In order to run run_findr.py, the necessary libraries and python script must be imported:
+Necessary library and python script imports:
 - sys
 - json
 - os
@@ -13,5 +13,15 @@ In order to run run_findr.py, the necessary libraries and python script must be 
 
 ##### findr_lib.py
 
+Necessary library imports:
+- os
+-- path
+-- system
+- csv
+- json
+- numpy
+- datetime
+- time
+- astropy.io,fits
 ##### sample.cfg
 
