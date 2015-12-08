@@ -3,7 +3,7 @@
 #### sample.cfg
 
 The sample.cfg file defines all the variables used in run_findr.py and findr_lib (variables are in _italics_):
-Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/src>
+
 - _max_processes_: max number of workers that can be ran simultaneously (defined as 2)
 - _fileshifts_: used for centering the images; defined as file_shifts.txt provided by Jared 
 - _darkmaster_path_: path to darkmaster.cpp located in Jared Males's bitbucket
@@ -15,6 +15,8 @@ Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/src>
 - _darklist_filename_: defined as darks.list (list of all the dark images passed into darkmaster.cpp) generated from running darkmaster.cpp
 - _smooth_window_: the number of images to normalize in each iteration (defined as 20)
 - _science_norms_: defined as all_sci_median_norms.dat (contains the normalization of the science images)
+
+Reference: Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/src>
 
 #### run_findr.py
 
