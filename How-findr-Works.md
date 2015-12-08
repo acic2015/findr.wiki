@@ -2,7 +2,7 @@
 
 #### sample.cfg
 
-The sample.cfg file defines all the variables used in run_findr.py and findr_lib (variables are in **bold**) (programs provided by Jared Males's bitbucket are in _italics_):
+The sample.cfg file defines all the variables used in run_findr.py and findr_lib (variables are in **bold**) (programs/files provided Jared Males in _italics_; the programs are located in Jared's bitbucket):
 
 - **max_processes**: max number of workers that can be ran simultaneously (defined as 2)
 - **fileshifts**: used for centering the images; defined as _file_shifts.txt_ provided by Jared
@@ -12,7 +12,7 @@ The sample.cfg file defines all the variables used in run_findr.py and findr_lib
 - **darksub_path**: path to _darksub.cpp_
       - _darksub.cpp_: subtracts the master dark from a science image
 - **fitscent_path**: path to _fitscent.cpp_
-      - _fitscent.cpp_: centers an image based on coordinates (**file_shifts.txt**)
+      - _fitscent.cpp_: centers an image based on coordinates (__file_shifts.txt_)
 - **outputfname**: the name of the .json and .tsv files created by run_findr.py (defined as metadata)
 - **masterdark_filename**: defined as masterdark.fits (the average of all the dark images in darks.list) generated from running darkmaster.cpp from Jared's bitbucket
 - **darknorms_filename**: defined as norm.dat (file containing median pixel intensity across the dark images) generated from running darkmaster.cpp
