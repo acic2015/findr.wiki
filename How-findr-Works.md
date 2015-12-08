@@ -16,7 +16,7 @@ The sample.cfg file defines all the variables used in run_findr.py and findr_lib
 - **outputfname**: the name of the .json and .tsv files created by run_findr.py (defined as metadata)
 - **masterdark_filename**: defined as masterdark.fits (the average of all the dark images in darks.list) generated from running _darkmaster.cpp_
 - **darknorms_filename**: defined as norm.dat (file containing median pixel intensity across the dark images) generated from running _darkmaster.cpp_
-- **darklist_filename**: defined as darks.list (list of all the dark images passed into _darkmaster.cpp_) generated from running _darkmaster.cpp_
+- **darklist_filename**: defined as darks.list (list of all the dark images passed into _darkmaster.cpp_)
 - **smooth_window**: the number of images to normalize in each iteration (defined as 20)
 - **science_norms**: defined as all_sci_median_norms.dat (contains the normalization of the science images)
 
