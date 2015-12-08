@@ -49,6 +49,8 @@ Necessary library and python script imports:
 
 #### findr_lib.py
 
+
+
 Necessary library imports:
 - os: path, system
 - csv
@@ -97,6 +99,13 @@ Necessary library imports:
 37. Gets norm values
 38. Gets shift values
 39. Skips remaining task
-40. 
+40. Builds subtraction task
+41. Builds centering task
+42. Executes subtraction tasks (parallel)
+43. Executes subtraction tasks (serial)
+44. Executes centering tasks (parallel)
+45. Executes centering tasks (serial)
+46. Returns list of final filenames
+
 
 
