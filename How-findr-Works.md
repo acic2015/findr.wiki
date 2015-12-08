@@ -2,23 +2,23 @@
 
 #### sample.cfg
 
-The sample.cfg file defines all the variables used in run_findr.py and findr_lib (variables are in _italics_):
+The sample.cfg file defines all the variables used in run_findr.py and findr_lib (variables are in **bold**):
 
-- _max_processes_: max number of workers that can be ran simultaneously (defined as 2)
-- _fileshifts_: used for centering the images; defined as **file_shifts.txt** provided by Jared
-      - **file_shifts.txt**: coordinates for the images 
-- _darkmaster_path_: path to **darkmaster.cpp** located in Jared Males's bitbucket
-      - **darkmaster.cpp**: combines the dark images into a master dark image
-- _darksub_path_: path to **darksub.cpp** located in Jared's bitbucket
-      - **darksub.cpp**: subtracts the master dark from a science image
-- _fitscent_path_: path to fitscent.cpp located in Jared's bitbucket
-      - **fitscent.cpp**: centers an image based on coordinates (**file_shifts.txt**)
-- _outputfname_: the name of the .json and .tsv files created by run_findr.py (defined as metadata)
-- _masterdark_filename_: defined as masterdark.fits (the average of all the dark images in darks.list) generated from running darkmaster.cpp from Jared's bitbucket
-- _darknorms_filename_: defined as norm.dat (file containing median pixel intensity across the dark images) generated from running darkmaster.cpp
-- _darklist_filename_: defined as darks.list (list of all the dark images passed into darkmaster.cpp) generated from running darkmaster.cpp
-- _smooth_window_: the number of images to normalize in each iteration (defined as 20)
-- _science_norms_: defined as all_sci_median_norms.dat (contains the normalization of the science images)
+- **max_processes**: max number of workers that can be ran simultaneously (defined as 2)
+- **fileshifts**: used for centering the images; defined as _file_shifts.txt_ provided by Jared
+      - _file_shifts.txt_: coordinates for the images 
+- **darkmaster_path**: path to _darkmaster.cpp_ located in Jared Males's bitbucket
+      - _darkmaster.cpp_: combines the dark images into a master dark image
+- **darksub_path**: path to _darksub.cpp_ located in Jared's bitbucket
+      - _darksub.cpp_: subtracts the master dark from a science image
+- **fitscent_path**: path to _fitscent.cpp_ located in Jared's bitbucket
+      - _fitscent.cpp_: centers an image based on coordinates (**file_shifts.txt**)
+- **outputfname**: the name of the .json and .tsv files created by run_findr.py (defined as metadata)
+- **masterdark_filename**: defined as masterdark.fits (the average of all the dark images in darks.list) generated from running darkmaster.cpp from Jared's bitbucket
+- **darknorms_filename*: defined as norm.dat (file containing median pixel intensity across the dark images) generated from running darkmaster.cpp
+- **darklist_filename**: defined as darks.list (list of all the dark images passed into _darkmaster.cpp_) generated from running darkmaster.cpp
+- **smooth_window**: the number of images to normalize in each iteration (defined as 20)
+- **science_norms**: defined as all_sci_median_norms.dat (contains the normalization of the science images)
 
 Reference: Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/src>
 
