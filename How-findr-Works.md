@@ -29,6 +29,9 @@ Necessary library and python script imports:
 - astropy.io.fits
 - findr_lib
 
+Inputs:
+Outputs:
+
 1. If the files does not exists.
       - Gets the path and cfg file name from passed args
       - Reads config_vals into findr_lib from file name
