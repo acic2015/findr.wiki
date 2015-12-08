@@ -30,6 +30,7 @@ Necessary library and python script imports:
 - findr_lib
 
 Inputs:
+
 Outputs:
 
 1. If the files does not exists.
@@ -64,6 +65,10 @@ Necessary library imports:
 - datetime
 - time
 - astropy.io,fits
+
+Inputs:
+
+Outputs:
 
 1. Gets all the metadata from the fits file hdulist
 2. Removes comment field
