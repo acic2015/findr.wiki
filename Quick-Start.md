@@ -4,4 +4,6 @@ Docker will provide all of the framework and dependencies of this project and he
 sudo apt-get update
 sudo apt-get install wget
 wget -qO- https://get.docker.com/ | sh
-docker pull pbieberstein/acic-findr```
+docker pull pbieberstein/acic-findr
+
+ddd
