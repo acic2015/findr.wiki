@@ -58,5 +58,45 @@ Necessary library imports:
 - time
 - astropy.io,fits
 
+1. Gets all the metadata from the fits file hdulist
+2. Removes comment field
+3. Creates a file called metadata.tsv for the output
+4. Sets up the writer, header fields, and delimiter
+5. Writes the header to the file
+6. Builds json file of metadata not sorted by VIMTYPE
+7. Sorts total_dic into dictionary by VIMTYPE
+8. Searches dictionary built by my other script
+9. Stores names of good files
+10. Returns those names
+11. Writes out a config file from a list
+12. Writes out a config file from a dictionary
+13. Writes dark images to config file
+14. Fills out required parameters
+15. Fills out bottom/top normalization coordinates if present
+16. Fills out height/width of centered normalization region (overrides normalization coordinates) if present
+17. Adds median options, if present
+18. Builds & calls darkmaster command
+19. Prepends text to filename
+20. Spawns a darksub command
+21. Spawns a fitscent command
+22. Calculates the centered moving average of the norm values for the image data set's top and bottom amplifiers
+23. Initial smoothing
+24. If the size is even, then smooth the smoother values
+25. Adjusts the science smoothed norm values based on the norm values
+26. Converts all timestamps to seconds since epoch
+27. Dark_time is now in seconds since epoch
+28. Sci_time is now in seconds since epoch
+29. Calculate deltas
+30. Shifts smoother norms
+31. Special case for the last dark and the last few sciences
+32. Builds list of science images to process
+33. Loads shift values from file to memory
+34. Builds norms and stores in memory
+35. Defines necessary variables
+36. Builds up commands for each science images
+37. Gets norm values
+38. Gets shift values
+39. Skips remaining task
+40. 
 
 
