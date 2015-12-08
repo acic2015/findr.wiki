@@ -2,20 +2,20 @@
 
 #### sample.cfg
 
-The sample.cfg file defines all the variables used in run_findr.py and findr_lib (variables are in **bold**):
+The sample.cfg file defines all the variables used in run_findr.py and findr_lib (variables are in **bold**) (programs provided by Jared Males's bitbucket are in _italics_):
 
 - **max_processes**: max number of workers that can be ran simultaneously (defined as 2)
 - **fileshifts**: used for centering the images; defined as _file_shifts.txt_ provided by Jared
       - _file_shifts.txt_: coordinates for the images 
-- **darkmaster_path**: path to _darkmaster.cpp_ located in Jared Males's bitbucket
+- **darkmaster_path**: path to _darkmaster.cpp_
       - _darkmaster.cpp_: combines the dark images into a master dark image
-- **darksub_path**: path to _darksub.cpp_ located in Jared's bitbucket
+- **darksub_path**: path to _darksub.cpp_
       - _darksub.cpp_: subtracts the master dark from a science image
-- **fitscent_path**: path to _fitscent.cpp_ located in Jared's bitbucket
+- **fitscent_path**: path to _fitscent.cpp_
       - _fitscent.cpp_: centers an image based on coordinates (**file_shifts.txt**)
 - **outputfname**: the name of the .json and .tsv files created by run_findr.py (defined as metadata)
 - **masterdark_filename**: defined as masterdark.fits (the average of all the dark images in darks.list) generated from running darkmaster.cpp from Jared's bitbucket
-- **darknorms_filename*: defined as norm.dat (file containing median pixel intensity across the dark images) generated from running darkmaster.cpp
+- **darknorms_filename**: defined as norm.dat (file containing median pixel intensity across the dark images) generated from running darkmaster.cpp
 - **darklist_filename**: defined as darks.list (list of all the dark images passed into _darkmaster.cpp_) generated from running darkmaster.cpp
 - **smooth_window**: the number of images to normalize in each iteration (defined as 20)
 - **science_norms**: defined as all_sci_median_norms.dat (contains the normalization of the science images)
