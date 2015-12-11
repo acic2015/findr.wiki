@@ -57,6 +57,8 @@ Outputs:
 8. TODO Klip-reduce
 9. Returns a dictionary of lists of good filenames sorted by type
 
+####### Functions:
+
 #### findr_lib.py
 
 Necessary library imports:
@@ -69,8 +71,7 @@ Necessary library imports:
 - astropy.io,fits
 
 Inputs:
-* sdfasdf 
-* asdfasdf
+
 
 Outputs:
 
@@ -121,5 +122,6 @@ Outputs:
 45. Executes centering tasks (serial)
 46. Returns list of final filenames
 
+####### Functions:
 
 
