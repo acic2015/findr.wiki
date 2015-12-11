@@ -59,8 +59,6 @@ Outputs:
 
 #### findr_lib.py
 
-
-
 Necessary library imports:
 - os: path, system
 - csv
@@ -71,6 +69,8 @@ Necessary library imports:
 - astropy.io,fits
 
 Inputs:
+* sdfasdf 
+* asdfasdf
 
 Outputs:
 
