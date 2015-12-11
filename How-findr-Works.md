@@ -22,9 +22,17 @@ The sample.cfg file defines all the variables used in run_findr.py and findr_lib
 
 Reference: Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/src>
 
-#### run_findr.py
+#### findr_reduce.py
 
-Necessary library and python script imports:
+###### Inputs: 
+- Config files
+
+###### Outputs:
+- 
+
+#### findr.py
+
+###### Necessary library and python script imports:
 - sys
 - json
 - os
@@ -33,9 +41,14 @@ Necessary library and python script imports:
 - astropy.io.fits
 - findr_lib
 
-Inputs:
+###### Inputs: 
+- Directory of FITS Images
+- findr config file
 
-Outputs:
+###### Outputs:
+- Centered dark subtracted images
+- Confirmation.norms (used to confirm the centered dark subtracted images)
+- Log files (.tsv and .json)
 
 1. If the files does not exists.
       - Gets the path and cfg file name from passed args
@@ -57,11 +70,13 @@ Outputs:
 8. TODO Klip-reduce
 9. Returns a dictionary of lists of good filenames sorted by type
 
-####### Functions:
+###### Functions:
 
 #### findr_lib.py
 
-Necessary library imports:
+Library of dependencies/functions for run_findr.py
+
+###### Necessary library imports:
 - os: path, system
 - csv
 - json
@@ -70,10 +85,10 @@ Necessary library imports:
 - time
 - astropy.io,fits
 
-Inputs:
+###### Inputs:
 
 
-Outputs:
+###### Outputs:
 
 1. Gets all the metadata from the fits file hdulist
 2. Removes comment field
@@ -122,6 +137,6 @@ Outputs:
 45. Executes centering tasks (serial)
 46. Returns list of final filenames
 
-####### Functions:
+###### Functions:
 
 
