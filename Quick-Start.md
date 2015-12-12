@@ -14,19 +14,22 @@ docker pull pbieberstein/acic-findr:latest
 
 ### Start google cloud instance
 Install iCommands on Google instance:
-- sudo yum install wget -y
-- sudo yum install bzip2 -y
-- mkdir ~/repos
-- cd ~/repos
-- wget http://www.iplantcollaborative.org/sites/default/files/irods/icommands.x86_64.tar.bz2
-- tar xfvj icommands.x86_64.tar.bz2
-# Add path to icommands
+```bash
+$ sudo yum install wget -y
+$ sudo yum install bzip2 -y
+$ mkdir ~/repos
+$ cd ~/repos
+$ wget http://www.iplantcollaborative.org/sites/default/files/irods/icommands.x86_64.tar.bz2
+$ tar xfvj icommands.x86_64.tar.bz2
+```
+> **Set Path:** Add path to icommands
 - vi ~/.bashrc
 -- add "export PATH=$HOME/library/bin:$PATH:$HOME/repos/icommands" to the bottom
 - source ~/.bashrc
 
-# Follow instructions at https://pods.iplantcollaborative.org/wiki/display/DS/Using+iCommands to set up IRods
-# We are connecting to iPlant in this example
+> **Note:** 
+> Follow instructions at https://pods.iplantcollaborative.org/wiki/display/DS/Using+iCommands to set up IRods
+> We are connecting to iPlant in this example:
 ```bash
 $ iinit
 $ # data.iplantcollaborative.org
