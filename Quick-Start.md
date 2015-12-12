@@ -1,14 +1,14 @@
 #### Creating a Google Cloud Instance
-Log into your Google Cloud account.
-In the top left, Click the menu button and select "Compute Engine"
-Click "Create Instance"
-	Name: whatever
-	Zone: us-central
-	CPU: 8 cores 52GB memory 2 virtual CPUs
-	Operating System: 
-		CentOS 7.1.1503
-		SSD Persistent Disk - 100GB
-At the bottom right of the VM's status screen, click the SSH button
+> Log into your Google Cloud account.
+> In the top left, Click the menu button and select "Compute Engine"
+> Click "Create Instance"
+>	Name: whatever
+>	Zone: us-central
+>	CPU: 8 cores 52GB memory 2 virtual CPUs
+>	Operating System: 
+>		CentOS 7.1.1503
+>		SSD Persistent Disk - 100GB
+> At the bottom right of the VM's status screen, click the SSH button
 
 #### Start google cloud instance
 > **Note:** 
