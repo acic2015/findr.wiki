@@ -1,11 +1,11 @@
-### Start google cloud instance
+#### Start google cloud instance
 > **Note:** 
 > Refer to https://cloud.google.com/docs/ for instructions on setting up an instance
 > We used Computing Instance with 8CPU and 52GB RAM and 100GB SSD Storage
 > We used CentOS 7
 
 
-Install iCommands on Google instance:
+#### Install iCommands on Google instance:
 ```bash
 $ sudo yum install wget -y
 $ sudo yum install bzip2 -y
@@ -21,6 +21,7 @@ $ echo 'export PATH=$PATH:~/repos/icommands' >> .bashrc
 $ # source ~/.bashrc
 ```
 
+#### Install iRods for fast data sharing
 > **Note:** 
 > Follow instructions at https://pods.iplantcollaborative.org/wiki/display/DS/Using+iCommands to set up IRods
 > - We are connecting to iPlant in this example:
@@ -34,7 +35,7 @@ $ # iplant
 $ # Password
 ```
 
-####Docker Installation
+#### Docker Installation
 > **Note:** Docker will provide all of the framework and dependencies of this project and here are quick instructions on installation for linux users. To get more information about docker, please check [here](docker) and [here](dockercode) for the contents of our docker image.
 > Refer to https://docs.docker.com/engine/installation/centos/ for any troubleshooting
 
@@ -52,6 +53,8 @@ $ sudo yum install docker-engine -y
 $ sudo service docker start
 $ sudo pull pbieberstein/acic-findr
 ```
+
+#### Get Data
 
 ```bash
 iget -r -T -v path/to/iPlant/DataDirectory ~/
