@@ -73,6 +73,13 @@ mkdir ~/data
 iget -r -T -v path/to/iPlant/DataDirectory ~/data
 ```
 
+#### Start Docker and attach volume
+```bash
+sudo docker run -it -v ~/data:/data pbieberstein/acic-findr:latest
+```
+
+
+
 
 #### *STILL TO BE DONE*
 - Run interactive Docker -v path/to/data
