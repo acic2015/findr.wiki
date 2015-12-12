@@ -17,8 +17,6 @@ $ tar xfvj icommands.x86_64.tar.bz2
 > **Set Path:** Add path to icommands
 
 ```bash
-
-$ # add "export PATH=$HOME/library/bin:$PATH:$HOME/repos/icommands" to the bottom
 $ echo 'export PATH=$PATH:~/repos/icommands' >> .bashrc
 $ # source ~/.bashrc
 ```
