@@ -1,8 +1,20 @@
+#### Creating a Google Cloud Instance
+Log into your Google Cloud account.
+In the top left, Click the menu button and select "Compute Engine"
+Click "Create Instance"
+	Name: whatever
+	Zone: us-central
+	CPU: 8 cores 52GB memory 2 virtual CPUs
+	Operating System: 
+		CentOS 7.1.1503
+		SSD Persistent Disk - 100GB
+At the bottom right of the VM's status screen, click the SSH button
+
 #### Start google cloud instance
 > **Note:** 
-> Refer to https://cloud.google.com/docs/ for instructions on setting up an instance
-> We used Computing Instance with 8CPU and 52GB RAM and 100GB SSD Storage
-> We used CentOS 7
+> Refer to https://cloud.google.com/docs/ for additional instructions on setting up an instance
+> We used a Computing Instance with 8CPU and 52GB RAM and 100GB SSD Storage
+> and CentOS 7
 
 
 #### Install iCommands on Google instance:
