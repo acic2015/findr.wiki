@@ -57,7 +57,8 @@ $ sudo pull pbieberstein/acic-findr
 #### Get Data
 
 ```bash
-iget -r -T -v path/to/iPlant/DataDirectory ~/
+mkdir ~/data
+iget -r -T -v path/to/iPlant/DataDirectory ~/data
 ```
 
 
