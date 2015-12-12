@@ -1,4 +1,4 @@
-[Quickstart](Quickstart)
-[What is Findr](Findr)
-[FAQ](FAQ)
-[Authors](Authors)
+1. [Quickstart](Quickstart)
+1. [What is Findr](Findr)
+1. [FAQ](FAQ)
+1. [Authors](Authors)
