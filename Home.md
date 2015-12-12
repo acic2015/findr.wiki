@@ -1,1 +1,4 @@
-![](http://i.imgur.com/PCcD9qb.png)Welcome to the findr wiki!
+![](http://i.imgur.com/prd3V1T.png)
+
+
+Findr is a project used to develop scalable infrastructure to run tens of thousands of telescope images through Jared's image processing pipelines for exoplanet detection.
