@@ -53,9 +53,10 @@ $ sudo service docker start
 $ sudo pull pbieberstein/acic-findr
 ```
 
-'''bash
+```bash
 iget -r -T -v path/to/iPlant/DataDirectory ~/
-'''
+```
+
 
 ### STILL TO BE DONE*
 Pull Data onto Google Instance
