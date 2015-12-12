@@ -2,6 +2,7 @@
 > **Note:** 
 > Refer to https://cloud.google.com/docs/ for instructions on setting up an instance
 > We used Computing Instance with 8CPU and 52GB RAM and 100GB SSD Storage
+> We used CentOS 7
 
 
 Install iCommands on Google instance:
@@ -36,14 +37,21 @@ $ # Password
 
 ####Docker Installation
 > **Note:** Docker will provide all of the framework and dependencies of this project and here are quick instructions on installation for linux users. To get more information about docker, please check [here](docker) and [here](dockercode) for the contents of our docker image.
+> Refer to https://docs.docker.com/engine/installation/centos/ for any troubleshooting
 
-
-The following code installs docker and downloads the docker image for use:
 ```bash
-sudo apt-get update
-sudo apt-get install wget
-wget -qO- https://get.docker.com/ | sh
-docker pull pbieberstein/acic-findr:latest
+$ sudo yum update
+$ sudo tee /etc/yum.repos.d/docker.repo <<-'EOF'
+[dockerrepo]
+name=Docker Repository
+baseurl=https://yum.dockerproject.org/repo/main/centos/$releasever/
+enabled=1
+gpgcheck=1
+gpgkey=https://yum.dockerproject.org/gpg
+EOF
+$ sudo yum install docker-engine -y
+$ sudo service docker start
+$ sudo pull pbieberstein/acic-findr
 ```
 
 
