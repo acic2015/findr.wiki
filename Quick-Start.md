@@ -61,8 +61,8 @@ iget -r -T -v path/to/iPlant/DataDirectory ~/
 ```
 
 
-### STILL TO BE DONE*
-Pull Data onto Google Instance
-Run interactive Docker -v path/to/data
+### *STILL TO BE DONE*
+- Pull Data onto Google Instance
+- Run interactive Docker -v path/to/data
 
 Install all dependencies (pull instructions from Dockerfile)
