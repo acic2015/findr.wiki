@@ -1,8 +1,13 @@
 ##Common Questions
+
 *Why doesn't it work on HPC?
+
 *Who is Jared Miles?
+
 *Who worked on this project?
+
 *What is the creative licensing?
+
 *It won't run on my cloud service, help.
 
 
