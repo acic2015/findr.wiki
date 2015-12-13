@@ -15,12 +15,12 @@
 | Team Member   | Role              | Contact Information  |
 | ------------- |:-----------------:| -----:|
 | Daniel Kapellusch   | Chief Programmer and Architect |dkapellusch@email.arizona.edu |
-| AJ Stangl | HPC and Cloud Computing deployment coordinator |ajstangl@gmail.com |
-| Asher Baltzell | Coordination and Infrastructure |ahaug@email.arizona.edu |
-| Alby Chaj | Programmer for smoothing algorithm  |albertachaj@email.arizona.edu |
+| AJ Stangl | HPC and Cloud Computing Deployment Coordinator |ajstangl@gmail.com |
+| Asher Baltzell | Team Lead and Coordination and Infrastructure Expert |ahaug@email.arizona.edu |
+| Alby Chaj | Programmer |albertachaj@email.arizona.edu |
 | Christian Greyeyes | HPC Deployment  |clgreyeyes@email.arizona.edu |
-| Alex Frank | Programmer for Sliding Window | franka1@email.arizona.edu |
-| Ryan Jicha | Programmer for Docker | rjicha@email.arizona.edu |
+| Alex Frank | Programmer | franka1@email.arizona.edu |
+| Ryan Jicha | Programmer | rjicha@email.arizona.edu |
 
 ###Benchmarking:
 | Team Member   | Role              | Contact Information  |
@@ -34,9 +34,9 @@
 | Team Member   | Role              | Contact Information  |
 | ------------- |:-----------------:| -----:|
 | Xavier Ortega    |    |ortegaxa@email.arizona.edu |
-| Philipp von Bieberstein   |         |pbieberstein@gmail.com |
+| Philipp von Bieberstein   |  Docker       |pbieberstein@gmail.com |
 | Roy Zacharias |      |Zachariasr@email.arizona.edu |
-| AJ Stangl |          |ajstangl@gmail.com |
+| AJ Stangl |  Docker        |ajstangl@gmail.com |
 | Brennen Meland |    |brennenmeland@email.arizona.edu |
 | Matt Madrid |    |matthewmadrid@email.arizona.edu |
 | Daniel Chen |    |danielchen@email.arizona.edu |
