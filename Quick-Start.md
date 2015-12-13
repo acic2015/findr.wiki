@@ -92,11 +92,13 @@ $ mkdir /data/klipreduce
 > TODO 
 
 #### Test Out Klipreduce with sample data set (pre-processed)
-> Download klipreduce inputs from tge git repo
-    * https://github.com/pbieberstein/ACIC-findr.git
+> Download klipreduce inputs from the git repo
+>   * https://github.com/pbieberstein/ACIC-findr.git
 > Or download it from irods 
-    * /iplant/home/jrmales/AppCIConcepts/klipReduce_test
+>   * /iplant/home/jrmales/AppCIConcepts/klipReduce_test
 >  For the following example the git repo is used but the process for using IRODS is the same as seen above. 
+
+
 ```bash
 $ git clone https://github.com/pbieberstein/ACIC-findr.git
 $ cd /root/ACIC-findr/test_files
