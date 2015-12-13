@@ -10,5 +10,4 @@
 [Benchmarking + Cost Analysis](Benchmarking)
 
 
-[Authors](Authors)
-
+[Contributors](Contributors)
