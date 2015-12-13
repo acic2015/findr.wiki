@@ -76,11 +76,19 @@ iget -r -T -v path/to/iPlant/DataDirectory ~/data
 
 #### Start Docker and attach volume
 ```bash
+# This attaches the data that was downloaded from IRODs to the root directory of your machine 
+# sudo docker run -it -v </path/in/instance>:</path/in/docker/> docker/image:latest
 sudo docker run -it -v ~/data:/data pbieberstein/acic-findr:latest
-mkdir /data/klipreduce
+# mkdir /data/klipreduce - Not requires unless you want to make a directory for klipreduce
 ```
 
-
+#### Test Out Klipreduce with sample data set (pre-processed)
+```bash
+# Download klipreduce inputs 
+$ git clone https://github.com/pbieberstein/ACIC-findr.git
+$ cd /root/ACIC-findr/test_files
+$ vi output_92.01000.conf
+$ 
 
 
 #### *STILL TO BE DONE*
