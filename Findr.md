@@ -8,13 +8,16 @@ The huge mass of light is the star and the small light to the right of it is par
 
 ## How Findr solves it
 
-The way Findr solves this problem is by developing scalable infrastructure to run tens of thousands of telescope images through [Jared's](Jared Miles) [image processing pipelines](https://bitbucket.org/jaredmales/acic/overview) for exoplanet detection.
+The way Findr solves this problem is by developing scalable infrastructure to run tens of thousands of telescope images through Jared's [image processing pipelines](https://bitbucket.org/jaredmales/acic/overview) for exoplanet detection.
  
 | Feature | Role |
 | --------- | :---------------------------------------------------: |
-| darkmaster | |
-| darksub | |
-| fitscent | |
-| klipReduce | |
+| darkmaster | combines darks into a master dark image|
+| darksub |subtract master dark from a science image |
+| fitscent | Program to center an image based on coordinates (coordinates for images @ file_shifts.txt)|
+| [klipReduce](http://makana.as.arizona.edu/acic/group__klipreduce.html) | Performs calculations for astrological reduction images. |
+
+
+
 
 
