@@ -2,6 +2,10 @@ Findr will be used to develop scalable infrastructure to run tens of thousands o
  
 | Feature | Role |
 | --------- | :---------------------------------------------------: |
+| darkmaster | |
+| darksub | |
+| fitscent | |
+| klipReduce | |
 
 
 When we are working with planets we need to be able to recognize 
