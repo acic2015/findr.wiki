@@ -1,8 +1,8 @@
 ###Project Supervisors:
 | Team Member   | Role              | Contact Information  |
 | ------------- |:-----------------:| -----:|
-| Nirav Merchant    |    |nirav@email.arizona.edu |
-| Eric Lyons   |           |elyons.uoa@gmail.com |
+| Nirav Merchant    | Project Supervisor |nirav@email.arizona.edu |
+| Eric Lyons   | Project Supervisor |elyons.uoa@gmail.com |
 
 ###Management:
 | Team Member   | Role              | Contact Information  |
