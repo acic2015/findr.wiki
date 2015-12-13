@@ -33,7 +33,7 @@ $ echo 'export PATH=$PATH:~/repos/icommands' >> .bashrc
 $ # source ~/.bashrc
 ```
 
-#### Install iRods for fast data sharing
+#### Initialize iRods for iPlant Datastore
 > **Note:** 
 > Follow instructions at https://pods.iplantcollaborative.org/wiki/display/DS/Using+iCommands to set up IRods
 > - We are connecting to iPlant in this example:
