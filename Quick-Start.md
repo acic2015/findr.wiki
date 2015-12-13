@@ -88,6 +88,9 @@ $ sudo docker run -it -v ~/data:/data pbieberstein/acic-findr:latest
 $ mkdir /data/klipreduce 
 ```
 
+### Pre-processing Raw Data
+> TODO 
+
 #### Test Out Klipreduce with sample data set (pre-processed)
 > Download klipreduce inputs 
 ```bash
