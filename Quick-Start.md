@@ -8,6 +8,7 @@
   * Operating System: 
     * CentOS 7.1.1503
     * SSD Persistent Disk - 100GB
+* Click Create at the bottom of the screen
 * At the bottom right of the VM's status screen, click the SSH button
 
 #### Start google cloud instance
