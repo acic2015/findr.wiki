@@ -13,7 +13,7 @@
 
 ###Compute:
 | Team Member   | Role              | Contact Information  |
-| ------------- |:-----------------:| ----- |
+| ------------- |:-----------------:| -----:|
 | Daniel Kapellusch   | Chief Programmer and Architect |dkapellusch@email.arizona.edu |
 | AJ Stangl | HPC and Cloud Computing deployment coordinator |ajstangl@gmail.com |
 | Asher Baltzell | Coordination and Infrastructure |ahaug@email.arizona.edu |
