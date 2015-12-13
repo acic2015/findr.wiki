@@ -16,7 +16,7 @@
 | ------------- |:-----------------:| -----:|
 | Matthew Shanks    |    |mcshanks@email.arizona.edu |
 | Daniel Kapellusch   | Chief Architect          |dkapellusch@email.arizona.edu |
-| AJ Stangl | are neat           |ajstangl@gmail.com |
+| AJ Stangl |          |ajstangl@gmail.com |
 | Asher Baltzell |         |ahaug@email.arizona.edu |
 | Alby Chaj |    |albertachaj@email.arizona.edu |
 | Christian Greyeyes |    |clgreyeyes@email.arizona.edu |
