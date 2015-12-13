@@ -114,6 +114,6 @@ $ klipReduce -c /path/to/output_92.01000.conf
 
 
 #### *STILL TO BE DONE*
-- Run klipreduce inside Docker as test
+- pre-process raw data in docker
 - figure out where output should go
 - figure out workque mode
