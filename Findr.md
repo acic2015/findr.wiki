@@ -18,4 +18,3 @@ The way Findr solves this problem is by developing scalable infrastructure to ru
 | klipReduce | |
 
 
-
