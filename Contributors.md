@@ -25,11 +25,10 @@
 ###Benchmarking:
 | Team Member   | Role              | Contact Information  |
 | ------------- |:-----------------:| -----:|
-| Ryan Jicha    |    |rjicha@email.arizona.edu   |
-| Arthur "AJ" Jicha |     |	ajicha@email.arizona.edu |
-| David Sidi    |          |ahaug@email.arizona.edu |
-| Erik Goodman |           |erkorivo@catworks.arizona.edu  |
-| Adam Soll |     | adamsoll@email.arizona.edu |
+| Arthur "AJ" Jicha | Management Liaison and Predictive Modeling |	ajicha@email.arizona.edu |
+| David Sidi    | iPlant Batching and Algorithm Improvements |ahaug@email.arizona.edu |
+| Erik Goodman | Benchmarking, Scaling, and Predictive Modeling |erkorivo@catworks.arizona.edu  |
+| Adam Soll | Benchmarking, Scaling, and Predictive Modeling | adamsoll@email.arizona.edu |
 
 ###Documention:
 | Team Member   | Role              | Contact Information  |
