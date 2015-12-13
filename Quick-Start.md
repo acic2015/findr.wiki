@@ -64,7 +64,7 @@ gpgkey=https://yum.dockerproject.org/gpg
 EOF
 $ sudo yum install docker-engine -y
 $ sudo service docker start
-$ sudo pull pbieberstein/acic-findr
+$ sudo docker pull pbieberstein/acic-findr
 ```
 
 #### Get Data
