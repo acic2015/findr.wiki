@@ -2,3 +2,5 @@
 
 
 Findr is a project used to develop scalable infrastructure to run tens of thousands of telescope images through Jared's image processing pipelines for exoplanet detection.
+
+This project is the product of the [2015 ]
