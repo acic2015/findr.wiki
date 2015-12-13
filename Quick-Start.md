@@ -14,7 +14,7 @@
 > **Note:** 
 > Refer to https://cloud.google.com/docs/ for additional instructions on setting up an instance
 > We used a Computing Instance with 8CPU and 52GB RAM and 100GB SSD Storage
-> and CentOS 7
+> with CentOS 7
 
 
 #### Install iCommands on Google instance:
