@@ -83,8 +83,8 @@ sudo docker run -it -v ~/data:/data pbieberstein/acic-findr:latest
 ```
 
 #### Test Out Klipreduce with sample data set (pre-processed)
-```bash
 > Download klipreduce inputs 
+```bash
 $ git clone https://github.com/pbieberstein/ACIC-findr.git
 $ cd /root/ACIC-findr/test_files
 $ vi output_92.01000.conf
@@ -107,7 +107,7 @@ $ klipReduce -c /path/to/output_92.01000.conf
     # starting regions 1
     # beginning worker
     ...
-
+```
 
 
 
