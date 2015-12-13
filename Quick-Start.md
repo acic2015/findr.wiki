@@ -92,7 +92,11 @@ $ mkdir /data/klipreduce
 > TODO 
 
 #### Test Out Klipreduce with sample data set (pre-processed)
-> Download klipreduce inputs 
+> Download klipreduce inputs from tge git repo
+    * https://github.com/pbieberstein/ACIC-findr.git
+> Or download it from irods 
+    * /iplant/home/jrmales/AppCIConcepts/klipReduce_test
+>  For the following example the git repo is used but the process for using IRODS is the same as seen above. 
 ```bash
 $ git clone https://github.com/pbieberstein/ACIC-findr.git
 $ cd /root/ACIC-findr/test_files
@@ -105,7 +109,7 @@ $ vi output_92.01000.conf
 # fakeFileName=/path/to/bpicb_zp_20151103_04_to_be_scaled_by_strehl.fits
 # fakeScaleFileName=/path/to/pre_file_strehl.txt
 ```
-> After these paths have been edited you can run klipReduce is ready
+> After these paths have been edited you can run klipReduce.
 ```bash 
 $ klipReduce -c /path/to/output_92.01000.conf 
     # Getting file list...
