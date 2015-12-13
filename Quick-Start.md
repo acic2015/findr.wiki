@@ -68,7 +68,9 @@ $ sudo docker pull pbieberstein/acic-findr
 ```
 
 #### Get Data
-
+* For klipReduce test use /iplant/home/asherkhb/client_data/fp1
+* For findr.py test use /iplant/home/jrmales/AppCIConcepts/Data/VisAO/visao_20141103_04/bPic_zp_sat_001
+* Full raw data set: /iplant/home/jrmales/AppCIConcepts/Data/VisAO/visao_20141103_04
 ```bash
 mkdir ~/data
 iget -r -T -v path/to/iPlant/DataDirectory ~/data
