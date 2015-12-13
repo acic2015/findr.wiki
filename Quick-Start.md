@@ -83,6 +83,6 @@ mkdir /data/klipreduce
 
 
 #### *STILL TO BE DONE*
-- Run interactive Docker -v path/to/data
-
-Install all dependencies (pull instructions from Dockerfile)
+- Run klipreduce inside Docker as test
+- figure out where output should go
+- figure out workque mode
