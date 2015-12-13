@@ -76,6 +76,7 @@ iget -r -T -v path/to/iPlant/DataDirectory ~/data
 #### Start Docker and attach volume
 ```bash
 sudo docker run -it -v ~/data:/data pbieberstein/acic-findr:latest
+mkdir /data/klipreduce
 ```
 
 
