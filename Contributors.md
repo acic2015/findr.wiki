@@ -16,7 +16,7 @@
 | ------------- |:-----------------:| -----:|
 | Daniel Kapellusch   | Chief Programmer and Architect |dkapellusch@email.arizona.edu |
 | AJ Stangl | HPC and Cloud Computing Deployment Coordinator |ajstangl@gmail.com |
-| Asher Baltzell | Team Lead and Coordination and Infrastructure Expert |ahaug@email.arizona.edu |
+| Asher Baltzell | Team Lead - Coordination and Infrastructure Expert |ahaug@email.arizona.edu |
 | Alby Chaj | Programmer |albertachaj@email.arizona.edu |
 | Christian Greyeyes | HPC Deployment  |clgreyeyes@email.arizona.edu |
 | Alex Frank | Programmer | franka1@email.arizona.edu |
