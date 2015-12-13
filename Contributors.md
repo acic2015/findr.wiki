@@ -13,13 +13,14 @@
 
 ###Compute:
 | Team Member   | Role              | Contact Information  |
-| ------------- |:-----------------:| -----:|
-| Matthew Shanks    |    |mcshanks@email.arizona.edu |
-| Daniel Kapellusch   | Chief Architect          |dkapellusch@email.arizona.edu |
-| AJ Stangl |          |ajstangl@gmail.com |
-| Asher Baltzell |         |ahaug@email.arizona.edu |
-| Alby Chaj |    |albertachaj@email.arizona.edu |
-| Christian Greyeyes |    |clgreyeyes@email.arizona.edu |
+| ------------- |:-----------------:| ----- |
+| Daniel Kapellusch   | Chief Programmer and Architect |dkapellusch@email.arizona.edu |
+| AJ Stangl | HPC and Cloud Computing deployment coordinator |ajstangl@gmail.com |
+| Asher Baltzell | Coordination and Infrastructure |ahaug@email.arizona.edu |
+| Alby Chaj | Programmer for smoothing algorithm  |albertachaj@email.arizona.edu |
+| Christian Greyeyes | HPC Deployment  |clgreyeyes@email.arizona.edu |
+| Alex Frank | Programmer for Sliding Window | franka1@email.arizona.edu |
+| Ryan Jicha | Programmer for Docker | rjicha@email.arizona.edu |
 
 ###Benchmarking:
 | Team Member   | Role              | Contact Information  |
