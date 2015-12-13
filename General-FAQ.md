@@ -1,6 +1,6 @@
 ##Common Questions
 
-* Why doesn't it work on HPC?
+* [Why doesn't it work on HPC?](####Why doesn't it work on HPC?)
 
 * Who is Jared Miles?
 
