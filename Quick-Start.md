@@ -95,8 +95,9 @@ $ vi output_92.01000.conf
 # maskFile=/path/to/bpicb_20141103_04_mask_256.fits
 # fakeFileName=/path/to/bpicb_zp_20151103_04_to_be_scaled_by_strehl.fits
 # fakeScaleFileName=/path/to/pre_file_strehl.txt
-
-# After these paths have been edited you can run klipReduce is ready
+```
+> After these paths have been edited you can run klipReduce is ready
+```bash 
 $ klipReduce -c /path/to/output_92.01000.conf 
     # Getting file list...
     # done.
