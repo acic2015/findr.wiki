@@ -10,6 +10,14 @@ This script arranges tasks into different logs based on completion or failure to
 
 This script creates a MakeFlow script based on a dictionary of light and dark images.
 
-### work_queue_example, wq_multiq_test, wq_test
+### work_queue_example
 
-These scripts serve as examples and tests for workqueue.
+This script serves as an example on how to use workqueue.
+
+### wq_multiq_test
+
+This script is a test that assigns tasks to workers selectively.
+
+### wq_test
+
+This script is another test that gets workers working.
