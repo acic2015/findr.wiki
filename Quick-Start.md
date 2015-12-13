@@ -84,11 +84,32 @@ sudo docker run -it -v ~/data:/data pbieberstein/acic-findr:latest
 
 #### Test Out Klipreduce with sample data set (pre-processed)
 ```bash
-# Download klipreduce inputs 
+> Download klipreduce inputs 
 $ git clone https://github.com/pbieberstein/ACIC-findr.git
 $ cd /root/ACIC-findr/test_files
 $ vi output_92.01000.conf
-$ 
+# Edit the following paths in the configuration file:
+# directory=/path/to/data
+# outputFile=/path/to/output_92.01000.fits
+# qualityFile=/path/to/pre_file_strehl.txt
+# maskFile=/path/to/bpicb_20141103_04_mask_256.fits
+# fakeFileName=/path/to/bpicb_zp_20151103_04_to_be_scaled_by_strehl.fits
+# fakeScaleFileName=/path/to/pre_file_strehl.txt
+
+# After these paths have been edited you can run klipReduce is ready
+$ klipReduce -c /path/to/output_92.01000.conf 
+    # Getting file list...
+    # done.
+    # Beginning
+    # Thresholding  . . .
+    # Done.  Selected 1229 out of 1229
+    # 138 138
+    # starting regions 1
+    # beginning worker
+    ...
+
+
+
 
 
 #### *STILL TO BE DONE*
