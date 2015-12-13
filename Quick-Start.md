@@ -20,6 +20,7 @@
 
 #### Install iCommands on Google instance:
 ```bash
+$ sudo yum update
 $ sudo yum install wget -y
 $ sudo yum install bzip2 -y
 $ mkdir ~/repos
@@ -53,7 +54,6 @@ $ # Password
 > Refer to https://docs.docker.com/engine/installation/centos/ for any troubleshooting
 
 ```bash
-$ sudo yum update
 $ sudo tee /etc/yum.repos.d/docker.repo <<-'EOF'
 [dockerrepo]
 name=Docker Repository
