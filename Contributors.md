@@ -7,7 +7,7 @@
 ###Management:
 | Team Member   | Role              | Contact Information  |
 | ------------- |:-----------------:| -----:|
-| Ian Kaufer    | General Manager   |ikaufer@email.arizona.edu |
+| Ian Kaufer    | Project Manager   |ikaufer@email.arizona.edu |
 | Asher Baltzell    | Communicate with Client          |ahaug@email.arizona.edu |
 | AJ Stangl | Relay between Compute and Benchmark          |ajstangl@gmail.com |
 
