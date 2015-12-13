@@ -31,7 +31,7 @@ $ tar xfvj icommands.x86_64.tar.bz2
 
 ```bash
 $ echo 'export PATH=$PATH:~/repos/icommands' >> .bashrc
-$ # source ~/.bashrc
+$ source ~/.bashrc
 ```
 
 #### Initialize iRods for iPlant Datastore
