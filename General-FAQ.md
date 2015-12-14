@@ -6,7 +6,7 @@
 
 * Who worked on this project?
 
-* [What is the creative licensing?](### What is the creative licensing on this project? Is it open source for me to use?)
+* [What is the creative licensing?](https://github.com/acic2015/findr/wiki/General-FAQ#what-is-the-creative-licensing-on-this-project-is-it-open-source-for-me-to-use)
 
 * [It won't run on my cloud service, help.](#It won't run on my cloud service, help.)
 
