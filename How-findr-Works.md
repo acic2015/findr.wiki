@@ -1,5 +1,3 @@
-# How findr Works
-
 #### sample.cfg
 
 The sample.cfg file defines all the variables used in findr.py and findr_lib (variables are in **bold**) (programs/files provided Jared Males in _italics_; the programs are located in Jared's bitbucket):
