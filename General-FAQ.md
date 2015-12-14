@@ -6,7 +6,7 @@
 
 * Who worked on this project?
 
-* What is the creative licensing?
+* [What is the creative licensing?](### What is the creative licensing on this project? Is it open source for me to use?)
 
 * [It won't run on my cloud service, help.](#It won't run on my cloud service, help.)
 
