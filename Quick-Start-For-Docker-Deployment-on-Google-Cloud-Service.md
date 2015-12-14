@@ -44,9 +44,9 @@ $ source ~/.bashrc
 $ iinit
 $ # data.iplantcollaborative.org
 $ # 1247
-$ # username
+$ # <username>
 $ # iplant
-$ # Password
+$ # <password>
 ```
 
 #### Docker Installation
