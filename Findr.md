@@ -1,6 +1,6 @@
 ## The Problem
 
-Our client [Jared Miles](Jared Miles) has a problem. He wants to analyze planets orbiting stars that are extremely far away but the planets cannot be easily distinguished from its very bright star. 
+Our client [Dr. Jared Males](Jared Males) has a problem. He wants to analyze planets orbiting stars that are extremely far away but the planets cannot be easily distinguished from its very bright star. 
 
 ![](http://i.imgur.com/vuZf9mD.png)
 
