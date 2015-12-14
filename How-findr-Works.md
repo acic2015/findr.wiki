@@ -2,7 +2,7 @@
 
 #### sample.cfg
 
-The sample.cfg file defines all the variables used in run_findr.py and findr_lib (variables are in **bold**) (programs/files provided Jared Males in _italics_; the programs are located in Jared's bitbucket):
+The sample.cfg file defines all the variables used in findr.py and findr_lib (variables are in **bold**) (programs/files provided Jared Males in _italics_; the programs are located in Jared's bitbucket):
 
 - **max_processes**: max number of workers that can be ran simultaneously (defined as 2)
 - **fileshifts**: used for centering the images; defined as _file_shifts.txt_ provided by Jared
@@ -70,8 +70,6 @@ Reference: Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/s
 8. TODO Klip-reduce
 9. Returns a dictionary of lists of good filenames sorted by type
 
-###### Functions:
-
 #### findr_lib.py
 
 Library of dependencies/functions for run_findr.py
@@ -85,10 +83,49 @@ Library of dependencies/functions for run_findr.py
 - time
 - astropy.io,fits
 
-###### Inputs:
-
-
-###### Outputs:
+###### Functions
+1. **get_metadata_and_sort**
+      - Gets all the metadata from the fits file hdulist and removes the comment field
+2. **make_tsv**
+      - Creates a file called metadata.tsv for the output
+      - Sets up the writer, header fields, and delimiter
+      - Writes the headers to the file
+3. **build_json**
+      - Builds json file of metadata not sorted by VIMTYPE
+4. **sort_dic**
+      - Sorts total_dic into dictionary by VIMTYPE
+5. **clean_dic**
+      - Searches dictionary
+      - Stores and returns the names of good files
+6. **writeListCfg
+      - Writes out a config file from a list
+7. **writeDictCfg
+      - Writes out a config file from a dictionary
+8. **runDarkmaster
+      - Writes dark images to config file
+      - Fills out required parameters
+      - Fills out bottom/top normalization coordinates, if present
+      - Fills out height/width of the centered normalization region (overrides normalization coordinates), if present 
+      - Adds median options, if present
+      - Builds and calls darkmaster command
+9. **prependToFilename**
+      - Prepends text to filename
+10. **spawnDsubCmd**
+      - Spawns a darksub command
+11. **spawnCentCmd**
+      - Spawns a fitscent command
+12. **loadShifts**
+      - Loads shift file
+13. **calc_cma**
+      - Calculates the centered moving average of the norm values for the image data set's top and bottom amplifiers
+14. **shift_cma**
+      - Adjusts the science smoothed norm values based on the norm values of the dark images.
+15. **runProcess**
+      - Runs a process
+16. **subtractAndCenter**
+      - Centers and subtracts the masterdark from each science image
+16. 
+      -
 
 1. Gets all the metadata from the fits file hdulist
 2. Removes comment field
