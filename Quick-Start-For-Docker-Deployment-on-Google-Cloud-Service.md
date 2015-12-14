@@ -115,6 +115,7 @@ $ python findr.py /path/to/data /path/to/sample.cfg
 >  For the following example the git repo is used but the process for using IRODS is the same as seen above. 
 
 ```bash
+$ cd /
 $ git clone https://github.com/pbieberstein/ACIC-findr.git
 $ cd /root/ACIC-findr/test_files
 $ vi output_92.01000.conf
