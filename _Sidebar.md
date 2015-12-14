@@ -4,7 +4,7 @@
 [What is Findr](Findr)
 
 
-[FAQ](FAQ)
+[FAQ](General FAQ)
 
 
 [Benchmarking + Cost Analysis](Benchmarking)
