@@ -1,7 +1,10 @@
 [Quickstart](Quick Start For Docker Deployment on Google Cloud Service)
 
 
-[What is Findr](Findr)
+[What is findr](Findr)
+
+
+[How findr Works](How findr Works)
 
 
 [FAQ](General FAQ)
