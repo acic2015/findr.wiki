@@ -1,6 +1,6 @@
 ##Common Questions
 
-* [Why doesn't it work on HPC?](#Why doesn't it work on HPC?)
+* [Why doesn't it work on HPC?](https://github.com/acic2015/findr/wiki/General-FAQ#why-doesnt-it-work-on-hpc)
 
 * [Who is Jared Males?](https://github.com/acic2015/findr/wiki/General-FAQ#who-is-jared-males)
 
