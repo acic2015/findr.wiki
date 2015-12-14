@@ -91,7 +91,12 @@ $ mkdir /data/klipreduce
 
 
 ### Pre-processing Raw Data
-> TODO 
+> Mount Data to the docker to be pre-processed as been about. This will place the raw data into the /root/data directory in docker.
+> In docker move to the location of the findr suite /root/repos/findr and execute the following:
+```bash
+$ python findr.py /path/to/data /path/to/sample.cfg
+```
+
 
 ### Workqueue Mode 
 > TODO
