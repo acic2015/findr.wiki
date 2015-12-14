@@ -4,7 +4,7 @@
 
 * Who is Jared Males?
 
-* Who worked on this project?
+* [Who worked on this project?](https://github.com/acic2015/findr/wiki/General-FAQ#who-worked-on-this-project)
 
 * [What is the creative licensing?](https://github.com/acic2015/findr/wiki/General-FAQ#what-is-the-creative-licensing-on-this-project-is-it-open-source-for-me-to-use)
 
