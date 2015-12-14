@@ -2,7 +2,7 @@
 
 * [Why doesn't it work on HPC?](#Why doesn't it work on HPC?)
 
-* Who is Jared Males?
+* [Who is Jared Males?](https://github.com/acic2015/findr/wiki/General-FAQ#who-is-jared-males)
 
 * [Who worked on this project?](https://github.com/acic2015/findr/wiki/General-FAQ#who-worked-on-this-project)
 
