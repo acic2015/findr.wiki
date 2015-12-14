@@ -13,33 +13,21 @@ The sample.cfg file defines all the variables used in findr.py and findr_lib (va
       - _darksub.cpp_: subtracts the master dark from a science image
 - **fitscent_path**: path to _fitscent.cpp_
       - _fitscent.cpp_: centers an image based on coordinates (_file_shifts.txt_)
+- **klipreduce_path**: path to _klipReduce.cpp_
+      - _klipReduce.cpp_: performs calculations for astrological reduction images
 - **outputfname**: the name of the .json and .tsv files created by run_findr.py (defined as metadata)
 - **masterdark_filename**: defined as masterdark.fits (the average of all the dark images in darks.list) generated from running _darkmaster.cpp_
 - **darknorms_filename**: defined as norm.dat (file containing median pixel intensity across the dark images) generated from running _darkmaster.cpp_
 - **darklist_filename**: defined as darks.list (list of all the dark images passed into _darkmaster.cpp_)
 - **smooth_window**: the number of images to normalize in each iteration (defined as 20)
 - **science_norms**: defined as all_sci_median_norms.dat (contains the normalization of the science images)
+- **fullimage_size**: full image size (defined as 512)
 
 Reference: Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/src>
 
-#### findr_reduce.py
-
-###### Inputs: 
-- Config files
-
-###### Outputs:
-- 
-
 #### findr.py
 
-###### Necessary library and python script imports:
-- sys
-- json
-- os
-- multiprocessing
-- ConfigParser
-- astropy.io.fits
-- findr_lib
+findr.py processes the raw FITS images.
 
 ###### Inputs: 
 - Directory of FITS Images
@@ -50,6 +38,7 @@ Reference: Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/s
 - Confirmation.norms (used to confirm the centered dark subtracted images)
 - Log files (.tsv and .json)
 
+###### Process
 1. If the files does not exists.
       - Gets the path and cfg file name from passed args
       - Reads config_vals into findr_lib from file name
@@ -65,23 +54,16 @@ Reference: Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/s
       - Reads in data from .json files
 4. Sorts metadata into dictionary of lists based on VIMTYPE
 5. Removes science files from metadata dictionary if AOLOOPST is OPEN
-6. Runs darkmaster
-7. Runs subtractAndCenter
-8. TODO Klip-reduce
-9. Returns a dictionary of lists of good filenames sorted by type
+6. Gets science image norms
+7. Generates master dark
+8. Sorts norms
+9. Runs subtractAndCenter
+10. Prints failure summary
+11. Returns a dictionary of lists of good filenames sorted by type
 
 #### findr_lib.py
 
-Library of dependencies/functions for run_findr.py
-
-###### Necessary library imports:
-- os: path, system
-- csv
-- json
-- numpy
-- datetime
-- time
-- astropy.io,fits
+findr_lib.py defines all the functions needed to run findr.py.
 
 ###### Functions
 1. **get_metadata_and_sort**
@@ -124,56 +106,9 @@ Library of dependencies/functions for run_findr.py
       - Runs a process
 16. **subtractAndCenter**
       - Centers and subtracts the masterdark from each science image
-16. 
-      -
-
-1. Gets all the metadata from the fits file hdulist
-2. Removes comment field
-3. Creates a file called metadata.tsv for the output
-4. Sets up the writer, header fields, and delimiter
-5. Writes the header to the file
-6. Builds json file of metadata not sorted by VIMTYPE
-7. Sorts total_dic into dictionary by VIMTYPE
-8. Searches dictionary built by my other script
-9. Stores names of good files
-10. Returns those names
-11. Writes out a config file from a list
-12. Writes out a config file from a dictionary
-13. Writes dark images to config file
-14. Fills out required parameters
-15. Fills out bottom/top normalization coordinates if present
-16. Fills out height/width of centered normalization region (overrides normalization coordinates) if present
-17. Adds median options, if present
-18. Builds & calls darkmaster command
-19. Prepends text to filename
-20. Spawns a darksub command
-21. Spawns a fitscent command
-22. Calculates the centered moving average of the norm values for the image data set's top and bottom amplifiers
-23. Initial smoothing
-24. If the size is even, then smooth the smoother values
-25. Adjusts the science smoothed norm values based on the norm values
-26. Converts all timestamps to seconds since epoch
-27. Dark_time is now in seconds since epoch
-28. Sci_time is now in seconds since epoch
-29. Calculate deltas
-30. Shifts smoother norms
-31. Special case for the last dark and the last few sciences
-32. Builds list of science images to process
-33. Loads shift values from file to memory
-34. Builds norms and stores in memory
-35. Defines necessary variables
-36. Builds up commands for each science images
-37. Gets norm values
-38. Gets shift values
-39. Skips remaining task
-40. Builds subtraction task
-41. Builds centering task
-42. Executes subtraction tasks (parallel)
-43. Executes subtraction tasks (serial)
-44. Executes centering tasks (parallel)
-45. Executes centering tasks (serial)
-46. Returns list of final filenames
-
-###### Functions:
+17. **getSciNorms**
+      - Normalizes the science images
+18. **normSort**
+      - Sorts the normalized science images
 
 
