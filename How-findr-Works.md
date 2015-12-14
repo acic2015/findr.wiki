@@ -27,7 +27,7 @@ Reference: Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/s
 
 #### findr.py
 
-findr.py processes the raw FITS images.
+findr.py processes the FITS images.
 
 ###### Inputs: 
 - Directory of FITS Images
@@ -79,11 +79,11 @@ findr_lib.py defines all the functions needed to run findr.py.
 5. **clean_dic**
       - Searches dictionary
       - Stores and returns the names of good files
-6. **writeListCfg
+6. **writeListCfg**
       - Writes out a config file from a list
-7. **writeDictCfg
+7. **writeDictCfg**
       - Writes out a config file from a dictionary
-8. **runDarkmaster
+8. **runDarkmaster**
       - Writes dark images to config file
       - Fills out required parameters
       - Fills out bottom/top normalization coordinates, if present
@@ -111,4 +111,14 @@ findr_lib.py defines all the functions needed to run findr.py.
 18. **normSort**
       - Sorts the normalized science images
 
+#### klipreduce_wq.py
 
+Performs calculations for astrological reduction images.
+
+###### Inputs:
+- list of config files
+- list of respective output files
+
+###### Outputs:
+- list of respective output files (updated)
+- Log files (alltasks.log, completetasks.log, and failedtasks.log)
