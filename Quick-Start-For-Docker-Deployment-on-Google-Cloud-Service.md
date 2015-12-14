@@ -87,7 +87,7 @@ iget -r -T -v path/to/iPlant/DataDirectory ~/data
 $ sudo docker run -it -v ~/data:/data pbieberstein/acic-findr:latest
 $ mkdir /data/klipreduce 
 ```
->**NOTE:** It is recomended that once you start your docker that you enter the directory that contains FINDR and perform a  pull to obtain the latest working version of findr. 
+>**NOTE:** It is recomended that once you start your docker that you enter the directory that contains FINDR (~/repos/findr/) and perform a  pull to obtain the latest working version of findr. 
 
 
 ### Pre-processing Raw Data
