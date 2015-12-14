@@ -50,7 +50,7 @@ $ # <password>
 ```
 
 #### Docker Installation
-> **Note:** Docker will provide all of the framework and dependencies of this project and here are quick instructions on installation for linux users. To get more information about docker, please check [here](docker) and [here](dockercode) for the contents of our docker image.
+> **Note:** Docker will provide all of the framework and dependencies of this project and here are quick instructions on installation for linux users. To get more information about docker, please check [here](https://hub.docker.com/r/pbieberstein/acic-findr/) and [here](https://hub.docker.com/r/pbieberstein/acic-findr/~/dockerfile/) for the contents of our docker image.
 > Refer to https://docs.docker.com/engine/installation/centos/ for any troubleshooting
 
 ```bash
