@@ -82,11 +82,13 @@ iget -r -T -v path/to/iPlant/DataDirectory ~/data
 
 #### Start Docker and attach volume
 > **NOTE:** This attaches the data that was downloaded from IRODs to the root directory of your machine
+
 ```bash
 # sudo docker run -it -v </path/in/instance>:</path/in/docker/> docker/image:latest
 $ sudo docker run -it -v ~/data:/data pbieberstein/acic-findr:latest
 $ mkdir /data/klipreduce 
 ```
+
 >**NOTE:** It is recomended that once you start your docker that you enter the directory that contains FINDR and perform a  pull to obtain the latest working version of findr. 
 > ```bash
 >$cd ~/repos/findr/ && git pull
@@ -96,6 +98,7 @@ $ mkdir /data/klipreduce
 ### Pre-processing Raw Data
 > Mount Data to the docker to be pre-processed as been about. This will place the raw data into the /root/data directory in docker.
 > In docker move to the location of the findr suite /root/repos/findr and execute the following:
+
 ```bash
 $ python findr.py /path/to/data /path/to/sample.cfg
 ```
