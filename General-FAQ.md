@@ -8,7 +8,7 @@
 
 * [What is the creative licensing?](https://github.com/acic2015/findr/wiki/General-FAQ#what-is-the-creative-licensing-on-this-project-is-it-open-source-for-me-to-use)
 
-* [It won't run on my cloud service, help.](https://github.com/acic2015/findr/wiki/General-FAQ#It-won't-run-on-my-cloud-service,-help.)
+* [It won't run on my cloud service, help.](https://github.com/acic2015/findr/wiki/General-FAQ#it-wont-run-on-my-cloud-service-help)
 
 
 ### Why doesn't it work on HPC?
