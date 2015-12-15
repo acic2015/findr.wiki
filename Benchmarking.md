@@ -25,7 +25,7 @@ Instance type = Linux on m4.2xlarge = 8 cores, 32GB RAM cost: $ 0.188  hourly
 ![](http://i.imgur.com/1nCjSys.png)
 
 Using processing time calculator excel sheet   
-In Github
+"In Github"
     
 YouTube Video.
 https://www.youtube.com/watch?v=rCJdhVBXCYg
