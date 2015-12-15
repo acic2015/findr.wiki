@@ -1,6 +1,6 @@
-#### sample.cfg
+#### findr_prepare_example.cfg
 
-The sample.cfg file defines all the variables used in findr.py and findr_lib (variables are in **bold**) (programs/files provided Jared Males in _italics_; the programs are located in Jared's bitbucket):
+The findr_prepare_example.cfg file defines all the variables used in findr_prepare.py and findr_lib.py (variables are in **bold**) (programs/files provided Jared Males in _italics_; the programs are located in Jared's bitbucket):
 
 - **max_processes**: max number of workers that can be ran simultaneously (defined as 2)
 - **fileshifts**: used for centering the images; defined as _file_shifts.txt_ provided by Jared
@@ -61,7 +61,7 @@ findr_prepare.py processes the FITS images.
 
 #### findr_lib.py
 
-findr_lib.py defines all the functions needed to run findr.py.
+findr_lib.py defines all the functions needed to run findr_prepare.py.
 
 ###### Functions
 1. **get_metadata_and_sort**
