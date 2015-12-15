@@ -1,5 +1,3 @@
-_**Benchmarking as of 14DEC15**_
-
 **Benchmarks from 11DEC15**
 
 77GB of data processed in 32 hour period
