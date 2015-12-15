@@ -3,6 +3,7 @@
 
 [What is findr](Findr)
 
+[What is docker](Docker)
 
 [How findr Works](How findr Works)
 
