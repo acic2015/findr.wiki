@@ -157,7 +157,7 @@ $ klipReduce -c /path/to/output_92.01000.conf
 - pre-process raw data in docker
 - figure out where output should go
     * for raw data output and fitscent output 
-- figure out workque mode
+- figure out workqueue mode
 
 
 ### Pre-processing Raw Data
