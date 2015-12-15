@@ -9,9 +9,13 @@ If we operate
 https://cloud.google.com/products/calculator/# 
 
 48 Servers with an instance type of n1-standard-8 (vCPUs: 8, RAM: 30GB)
+
 8 cores X 48 instances = 384 cores used.
+
 One SSD 375GB
+
 Over a 32 hour period. 
+
 Estimated cost $787.20 for 32 hours at about $24.6 per hour. 
 
 ![](http://i.imgur.com/vFFMGyN.png)
@@ -21,8 +25,8 @@ http://calculator.s3.amazonaws.com/index.html
 
 Same settings as google:
  
-Instance type = Linux on m4.2xlarge = 8 cores, 32GB RAM cost: $ 0.188  hourly 
-![](http://i.imgur.com/1nCjSys.png)
+Instance type = Linux on m4.2xlarge = 8 cores, 32GB RAM cost: $ 0.188  hourly Total = 791.49
+![](http://i.imgur.com/FqQcjZK.png)
 
 Using processing time calculator excel sheet   
 "In Github"
