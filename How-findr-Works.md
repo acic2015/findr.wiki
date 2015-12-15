@@ -23,12 +23,12 @@ The sample.cfg file defines all the variables used in findr.py and findr_lib (va
 
 Reference: Jared Males's bitbucket url: <https://bitbucket.org/jaredmales/acic/src>
 
-#### findr.py
+#### findr_prepare.py
 
-findr.py processes the FITS images.
+findr_prepare.py processes the FITS images.
 
 ###### Inputs: 
-- Directory of FITS Images
+- klipReduce path (usually just 'klipReduce', a prefix for the run, and a configList or resume options.)
 - findr config file
 
 ###### Outputs:
@@ -109,7 +109,7 @@ findr_lib.py defines all the functions needed to run findr.py.
 18. **normSort**
       - Sorts the normalized science images
 
-#### klipreduce_wq.py
+#### findr_reduce.py
 
 Performs calculations for astrological reduction images.
 
