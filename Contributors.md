@@ -26,7 +26,7 @@
 | Team Member   | Role              | Contact Information  |
 | ------------- |:-----------------:| -----:|
 | Arthur "AJ" Jicha | Management Liaison and Predictive Modeling |	ajicha@email.arizona.edu |
-| David Sidi    | iPlant Batching and Algorithm Improvements |ahaug@email.arizona.edu |
+| David Sidi    | iPlant Batching and Algorithm Improvements |dsidi@email.arizona.edu |
 | Erik Goodman | Benchmarking, Scaling, and Predictive Modeling |erkorivo@catworks.arizona.edu  |
 | Adam Soll | Benchmarking, Scaling, and Predictive Modeling | adamsoll@email.arizona.edu |
 
