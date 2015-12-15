@@ -24,19 +24,20 @@ Using the tools that Jared gave us, Findr splits up the task of analyzing the FI
 ###Config Generator
 | Feature | Role |
 | --------- | :---------------------------------------------------: |
-|[config_generator.py](https://github.com/acic2015/findr/blob/master/Config_Generator/config_generator.py)||
-|[sweeper.cfg](https://github.com/acic2015/findr/blob/master/Config_Generator/sweeper.cfg)||
-|[template.cfg](https://github.com/acic2015/findr/blob/master/Config_Generator/template.cfg)||
+|[config_generator.py](https://github.com/acic2015/findr/blob/master/Config_Generator/config_generator.py)|This script will perform the parameter sweep and generate
+57500 config files for use in klipReduce|
+|[sweeper.cfg](https://github.com/acic2015/findr/blob/master/Config_Generator/sweeper.cfg)|Defines parameters of config|
+|[template.cfg](https://github.com/acic2015/findr/blob/master/Config_Generator/template.cfg)|Helps structure of config|
 
 
 ###Main
 | Feature | Role |
 | --------- | :---------------------------------------------------: |
-|[findr_prepare.py](https://github.com/acic2015/findr/blob/master/findr_prepare.py)|Program to preprocess (darksubtract, center)|
+|[findr_prepare.py](https://github.com/acic2015/findr/blob/master/findr_prepare.py)|Prepares and sorts the usable data|
 |[findr_lib.py](https://github.com/acic2015/findr/blob/master/findr_lib.py)|Core library for the findr tools|
-|[findr_reduce.py](https://github.com/acic2015/findr/blob/master/findr_reduce.py)|Core library for the findr tools|
-|[findr_prepare_example.cfg](https://github.com/acic2015/findr/blob/master/findr_prepare_example.cfg)|
-|[requirements.txt](https://github.com/acic2015/findr/blob/master/requirements.txt)|Core library for the findr tools|
+|[findr_reduce.py](https://github.com/acic2015/findr/blob/master/findr_reduce.py)|Runs klipReduce|
+|[findr_prepare_example.cfg](https://github.com/acic2015/findr/blob/master/findr_prepare_example.cfg)|Sets the parameters for findr_prepare.py|
+|[requirements.txt](https://github.com/acic2015/findr/blob/master/requirements.txt)|Description of core library for the findr tools|
 
 
 
