@@ -138,7 +138,10 @@ $ vi output_92.01000.conf
 >>```
 
 
+
 > After these paths have been edited you can run klipReduce.
+
+
 ```bash 
 $ klipReduce -c /path/to/output_92.01000.conf 
     # Getting file list...
