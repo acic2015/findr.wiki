@@ -3,9 +3,9 @@
 77GB of data processed in a 32 hour period
 All images size were around 2.108MB
 If we divide 77000 / 2.108 = 36527 files processed in 32 hour
-If we operate 
 
-"Google Cloud Platform Pricing Calculator"
+
+If we operate  "Google Cloud Platform Pricing Calculator"
 https://cloud.google.com/products/calculator/# 
 
 48 Servers with an instance type of n1-standard-8 (vCPUs: 8, RAM: 30GB)
@@ -29,9 +29,13 @@ Instance type = Linux on m4.2xlarge = 8 cores, 32GB RAM cost: $ 0.188  hourly To
 ![](http://i.imgur.com/FqQcjZK.png)
 
 Using processing time calculator excel sheet   
-"In Github"
-    
-YouTube Video.
+
+https://www.dropbox.com/s/w3molyirdnks54n/Benchmarks_Calculator.xlsx?dl=0
+
+(Dropbox link) select; No thanks, continue to view → then download (upper right corner)  
+View the link below, YouTube Video tutorial.
+
+
 https://www.youtube.com/watch?v=rCJdhVBXCYg
 
 
