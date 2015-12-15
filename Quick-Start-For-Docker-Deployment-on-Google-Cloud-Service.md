@@ -68,6 +68,9 @@ $ sudo docker pull pbieberstein/acic-findr
 ```
 
 #### Get Data
+>**Note:** for this tutorial we used the klipReduce test dataset
+
+
 * For klipReduce test use
     * /iplant/home/asherkhb/client_data/fp1
 * For findr.py test use
@@ -88,20 +91,12 @@ iget -r -T -v path/to/iPlant/DataDirectory ~/data
 $ sudo docker run -it -v ~/data:/data pbieberstein/acic-findr:latest
 $ mkdir /data/klipreduce 
 ```
+> This will attach the volume to /data/ inside the docker image
 
 >**NOTE:** It is recomended that once you start your docker that you enter the directory that contains FINDR and perform a  pull to obtain the latest working version of findr. 
 > ```bash
 >$cd ~/repos/findr/ && git pull
 >```
-
-
-### Pre-processing Raw Data
-> Mount Data to the docker to be pre-processed as been about. This will place the raw data into the /root/data directory in docker.
-> In docker move to the location of the findr suite /root/repos/findr and execute the following:
-
-```bash
-$ python findr.py /path/to/data /path/to/sample.cfg
-```
 
 
 ### Workqueue Mode 
@@ -163,3 +158,12 @@ $ klipReduce -c /path/to/output_92.01000.conf
 - figure out where output should go
     * for raw data output and fitscent output 
 - figure out workque mode
+
+
+### Pre-processing Raw Data
+> Mount Data to the docker to be pre-processed as been about. This will place the raw data into the /root/data directory in docker.
+> In docker move to the location of the findr suite /root/repos/findr and execute the following:
+
+```bash
+$ python findr.py /path/to/data /path/to/sample.cfg
+```
