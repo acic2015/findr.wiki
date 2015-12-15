@@ -33,11 +33,11 @@
 ###Documention:
 | Team Member   | Role              | Contact Information  |
 | ------------- |:-----------------:| -----:|
-| Xavier Ortega    |    |ortegaxa@email.arizona.edu |
-| Philipp von Bieberstein   |  Docker       |pbieberstein@gmail.com |
-| Roy Zacharias |      |Zachariasr@email.arizona.edu |
-| AJ Stangl |  Docker        |ajstangl@gmail.com |
-| Brennen Meland |    |brennenmeland@email.arizona.edu |
-| Matt Madrid |    |matthewmadrid@email.arizona.edu |
-| Daniel Chen |    |danielchen@email.arizona.edu |
-| Hyunjae Park |    |hpark12@email.arizona.edu |
+| Xavier Ortega    | Web UI Development |ortegaxa@email.arizona.edu |
+| Philipp von Bieberstein   | Docker Development |pbieberstein@gmail.com |
+| Roy Zacharias | Bechmarking |Zachariasr@email.arizona.edu |
+| AJ Stangl | Docker Development |ajstangl@gmail.com |
+| Brennen Meland | Docker Documentation |brennenmeland@email.arizona.edu |
+| Matt Madrid | Quickstart Video |matthewmadrid@email.arizona.edu |
+| Daniel Chen | Findr.py Documentation |danielchen@email.arizona.edu |
+| Hyunjae Park | Wiki and Github Maintenance |hpark12@email.arizona.edu |
