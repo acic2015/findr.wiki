@@ -25,7 +25,7 @@ http://calculator.s3.amazonaws.com/index.html
 
 Same settings as google:
  
-Instance type = Linux on m4.2xlarge = 8 cores, 32GB RAM cost: $ 0.188  hourly Total = 791.49
+Instance type = Linux on m4.2xlarge = 8 cores, 32GB RAM cost: $ 0.188  hourly Total = $791.49 / 32 hours = $24.73 per hour
 ![](http://i.imgur.com/FqQcjZK.png)
 
 Using processing time calculator excel sheet   
