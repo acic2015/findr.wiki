@@ -1,5 +1,6 @@
 ####Video Tutorial
 Disclaimer: You will still need to have this page open to copy the file directories.
+
 [Findr tutorial for docker deployment on google cloud](https://www.youtube.com/watch?v=KpsEzRwJhwY&feature=youtu.be)
 
 #### Creating a Google Cloud Instance
