@@ -3,16 +3,16 @@
 The findr_prepare_example.cfg file defines all the variables used in findr_prepare.py and findr_lib.py (variables are in **bold**) (programs/files provided Jared Males in _italics_; the programs are located in Jared's bitbucket):
 
 ##### Required
-- **max_processes**: max number of processes that can be ran simultaneously, i.e. core # (ddefault 2)
+- **max_processes**: max number of processes that can be ran simultaneously, i.e. core # (default 2)
 - **fileshifts**: shift coordinates used for centering the images; REQUIRED input by user.
       - _Examples/file_shifts.txt_: example file_shift coordinate document 
-- **darkmaster_path**: path to darkmaster executible (just "darkmaster" if installed into path)
+- **darkmaster_path**: path to darkmaster executable (just "darkmaster" if installed into path)
       - _darkmaster.cpp_: combines the dark images into a master dark image
-- **darksub_path**: path to darksub executible (just "darksub" if installed into path)
+- **darksub_path**: path to darksub executable (just "darksub" if installed into path)
       - _darksub.cpp_: subtracts the master dark from a science image
-- **fitscent_path**: path to fitscent executible (just "fitscent if installed into path)
+- **fitscent_path**: path to fitscent executable (just "fitscent if installed into path)
       - _fitscent.cpp_: centers an image based on coordinates (_file_shifts.txt_)
-- **klipreduce_path**: path to klipReduce (just "klipReduce if installed into path)
+- **klipreduce_path**: path to klipReduce executable (just "klipReduce if installed into path)
       - _klipReduce.cpp_: performs calculations for astrological reduction images
 - **outputfname**: the name of the metadata log .json and .tsv files created by findr_prepare.py (default metadata) - Must remove logs or change outputfname if completely restarting, or will load these files instead of extracting metadata
 - **masterdark_filename**: Name to assign master dark image (the average of all the dark images in darks.list) generated from running _darkmaster.cpp_ (default masterdark.fits)
@@ -20,6 +20,7 @@ The findr_prepare_example.cfg file defines all the variables used in findr_prepa
 - **darklist_filename**: name to assign list of a all dark images (list of all the dark images passed into _darkmaster.cpp_) (default darks.list)
 - **smooth_window**: the number of images to smooth norms by when calculating scaling values (default 1)
 - **fullimage_size**: full image size (default 1024)
+
 ##### Optional
 - **alt_scienorms**: Path to science norm file (default is to calculate)
 - **alt_darkenorms**: Path to dark norm file (default is to calculate)
