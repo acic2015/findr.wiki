@@ -12,7 +12,7 @@
 
 
 ### Why doesn't it work on HPC?
-In order to run klipreduce there are many dependencies that are required including but not limited to an up to date g++ compiler and libraries as described in the mxlib documentation. The HPC does not allow for easy installation and all dependecies must be compilled from source. Unfortunatlly the Boost and GSL libraries do not link correctly when compiled making mxlib virtually impossible to compile.
+In order to run klipReduce there are many dependencies that are required including but not limited to an up to date g++ compiler and libraries as described in the mxlib documentation. The HPC does not allow for easy installation and all dependencies must be compilled from source. Unfortunately the Boost and GSL libraries do not link correctly when compiled making mxlib virtually impossible to compile.
 
 ### Who is Jared Males?
 [Jared Males](http://makana.as.arizona.edu/) is the client of the Findr Project. He is a very prolific scientist who received his Ph.D. in Astronomy at the University of Arizona after serving and receiving many accolades in the Navy Nuclear Power Program. Today he spends his days in front of a VisAO camera, the world's first diffraction-limited visible-wavelength camera on a large telescope, in hopes of finding a habitable planet.
