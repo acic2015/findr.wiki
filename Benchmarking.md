@@ -1,6 +1,6 @@
 **Benchmarks from 11DEC15**
 
-77GB of data processed in 32 hour period
+77GB of data processed in a 32 hour period
 All images size were around 2.108MB
 If we divide 77000 / 2.108 = 36527 files processed in 32 hour
 If we operate 
