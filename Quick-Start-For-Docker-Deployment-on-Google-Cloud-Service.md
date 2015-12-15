@@ -127,6 +127,17 @@ $ vi output_92.01000.conf
 # fakeFileName=/path/to/bpicb_zp_20151103_04_to_be_scaled_by_strehl.fits
 # fakeScaleFileName=/path/to/pre_file_strehl.txt
 ```
+>> If you're following this tutorial it will be:
+>>```bash
+# directory=/data/fp1
+# outputFile=/root/ACIC-findr/test_files/output_92.01000.fits
+# qualityFile=/root/ACIC-findr/test_files/pre_file_strehl.txt
+# maskFile=/root/ACIC-findr/test_files/bpicb_20141103_04_mask_256.fits
+# fakeFileName=/root/ACIC-findr/test_files/bpicb_zp_20151103_04_to_be_scaled_by_strehl.fits
+# fakeScaleFileName=/root/ACIC-findr/test_files/pre_file_strehl.txt
+>>```
+
+
 > After these paths have been edited you can run klipReduce.
 ```bash 
 $ klipReduce -c /path/to/output_92.01000.conf 
