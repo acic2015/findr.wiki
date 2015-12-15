@@ -24,8 +24,7 @@ Using the tools that Jared gave us, Findr splits up the task of analyzing the FI
 ###Config Generator
 | Feature | Role |
 | --------- | :---------------------------------------------------: |
-|[config_generator.py](https://github.com/acic2015/findr/blob/master/Config_Generator/config_generator.py)|This script will perform the parameter sweep and generate
-57500 config files for use in klipReduce|
+|[config_generator.py](https://github.com/acic2015/findr/blob/master/Config_Generator/config_generator.py)|This script will perform the parameter sweep and generate 57500 config files for use in klipReduce|
 |[sweeper.cfg](https://github.com/acic2015/findr/blob/master/Config_Generator/sweeper.cfg)|Defines parameters of config|
 |[template.cfg](https://github.com/acic2015/findr/blob/master/Config_Generator/template.cfg)|Helps structure of config|
 
