@@ -1,3 +1,7 @@
+####Video Tutorial
+Disclaimer: You will still need to have this page open to copy the file directories.
+[Findr tutorial for docker deployment on google cloud](https://www.youtube.com/watch?v=KpsEzRwJhwY&feature=youtu.be)
+
 #### Creating a Google Cloud Instance
 * Log into your Google Cloud account.
 * In the top left, Click the menu button and select "Compute Engine"
