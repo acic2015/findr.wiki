@@ -1,4 +1,3 @@
-###What is Docker?
 ![http://blog.docker.com/wp-content/uploads/2013/08/KuDr42X_ITXghJhSInDZekNEF0jLt3NeVxtRye3tqco.png](http://blog.docker.com/wp-content/uploads/2013/08/KuDr42X_ITXghJhSInDZekNEF0jLt3NeVxtRye3tqco.png)
 
 Docker is a container-based technology that simplifies the development process. What it does is essentially, it wraps up an application in everything it needs to run, whether that be dependencies, operating systems, system libraries, and etc. allowing the application to be run just about anywhere.
