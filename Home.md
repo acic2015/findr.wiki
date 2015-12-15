@@ -1,5 +1,5 @@
 ![](http://i.imgur.com/prd3V1T.png)
-
+####Findr (Fits Image Normalization through Distributed Resources):
 
 Findr provides a means to leverage scalable computing infrastructure for [Dr. Males'](https://github.com/acic2015/findr/wiki/General-FAQ#who-is-jared-males) exoplanet imaging pipelines on a cloud service using [docker](https://github.com/acic2015/findr/wiki/What-is-Docker%3F) containers.
 
