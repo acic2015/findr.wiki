@@ -12,10 +12,10 @@
 
 
 ### Why doesn't it work on HPC?
-In order to run klipreduce there are many dependencies that are required including but not limited to an up to date G++ compiler and libraries as described in the mxlib documentation. The HPC does not allow for easy installation and all dependecies must be compilled from source. Unfortunatlly the Boost and GSL libraries do not link correctly when compiled making mxlib virtually impossible to compile.
+In order to run klipreduce there are many dependencies that are required including but not limited to an up to date g++ compiler and libraries as described in the mxlib documentation. The HPC does not allow for easy installation and all dependecies must be compilled from source. Unfortunatlly the Boost and GSL libraries do not link correctly when compiled making mxlib virtually impossible to compile.
 
 ### Who is Jared Males?
-[Jared Males](http://makana.as.arizona.edu/) is the client of the Findr Project. He is a very prolific scientist who received his Ph.D. in Astronom at the University of Arizona after serving and receiving many accolades in the Navy Nuclear Power Program. Today he spends his days in front of a VisAO camera, the world's first diffraction-limited visible-wavelength camera on a large telescope in hopes of finding a habitable planet.
+[Jared Males](http://makana.as.arizona.edu/) is the client of the Findr Project. He is a very prolific scientist who received his Ph.D. in Astronomy at the University of Arizona after serving and receiving many accolades in the Navy Nuclear Power Program. Today he spends his days in front of a VisAO camera, the world's first diffraction-limited visible-wavelength camera on a large telescope, in hopes of finding a habitable planet.
 
 ### Who worked on this project?
 The class of Applied Cyberinfrastructure Concepts fall 2015 of the University of Arizona, co-taught by [Nirav Merchant](http://www.bio5.org/about/scientists/nirav-merchant) and [Eric Lyons](https://cals.arizona.edu/spls/content/eric). Please refer to our [contributors](Contributors) page for more information on the distribution of the workload.
