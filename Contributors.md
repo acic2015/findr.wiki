@@ -39,5 +39,5 @@
 | AJ Stangl | Docker Development |ajstangl@gmail.com |
 | Brennen Meland | Docker Documentation |brennenmeland@email.arizona.edu |
 | Matt Madrid | Quickstart Video |matthewmadrid@email.arizona.edu |
-| Daniel Chen | Findr.py Documentation |danielchen@email.arizona.edu |
-| Hyunjae Park | Wiki and Github Maintenance |hpark12@email.arizona.edu |
+| Daniel Chen | Findr main script Documentation |danielchen@email.arizona.edu |
+| Hyunjae Park | Management Liaison and Wiki/Github Maintenance |hpark12@email.arizona.edu |
