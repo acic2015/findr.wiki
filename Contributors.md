@@ -7,7 +7,7 @@
 
 ## Original Contributors
 
-### Project Supervisors
+#### Project Supervisors
 
 | Team Member    | Role               | Contact Information       |
 | -------------- | ------------------ | ------------------------- |
@@ -15,7 +15,7 @@
 | Eric Lyons     | Project Supervisor | elyons.uoa@gmail.com      |
 | Jared Males    | Project Client     | jrmales@email.arizona.edu |
 
-### Project Management
+#### Project Management
 
 | Team Member    | Role                  | Contact Information       |
 | -------------- | --------------------- | ------------------------- |
@@ -23,7 +23,7 @@
 | Asher Baltzell | Client Communications | ahaug@email.arizona.edu   |
 | AJ Stangl      | Team Communications   | ajstangl@gmail.com        |
 
-### Compute Team
+#### Compute Team
 
 | Team Member        | Role              | Contact Information  |
 | ------------------ | -------------------------------------------------- | ----------------------------- |
@@ -35,7 +35,7 @@
 | Ryan Jicha         | Programmer                                         | rjicha@email.arizona.edu      |
 | Christian Greyeyes | HPC Deployment                                     | clgreyeyes@email.arizona.edu  |
 
-### Benchmarking Team
+#### Benchmarking Team
 
 | Team Member       | Role                                           | Contact Information           |
 | ----------------- | ---------------------------------------------- | ----------------------------- |
@@ -44,7 +44,7 @@
 | Erik Goodman      | Benchmarking, Scaling, and Predictive Modeling | erkorivo@catworks.arizona.edu |
 | Adam Soll         | Benchmarking, Scaling, and Predictive Modeling | adamsoll@email.arizona.edu    |
 
-### Documentation Team
+#### Documentation Team
 
 | Team Member             | Role                                           | Contact Information             |
 | ----------------------- | ---------------------------------------------- | ------------------------------- |
