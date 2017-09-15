@@ -1,17 +1,20 @@
-###Project Supervisors:
-| Team Member   | Role              | Contact Information  |
-| ------------- |:-----------------:| -----:|
-| Nirav Merchant    | Project Supervisor |nirav@email.arizona.edu |
-| Eric Lyons   | Project Supervisor |elyons.uoa@gmail.com |
+### Project Supervisors
+| Team Member    | Role               | Contact Information       |
+| -------------- | ------------------ | ------------------------- |
+| Nirav Merchant | Project Supervisor | nirav@email.arizona.edu   |
+| Eric Lyons     | Project Supervisor | elyons.uoa@gmail.com      |
+| Jared Males    | Project Client     | jrmales@email.arizona.edu |
 
-###Management:
+### Project Management
+
 | Team Member   | Role              | Contact Information  |
 | ------------- |:-----------------:| -----:|
 | Ian Kaufer    | Project Manager   |ikaufer@email.arizona.edu |
 | Asher Baltzell    | Communicate with Client          |ahaug@email.arizona.edu |
 | AJ Stangl | Relay between Compute and Benchmark          |ajstangl@gmail.com |
 
-###Compute:
+### Compute Team
+
 | Team Member   | Role              | Contact Information  |
 | ------------- |:-----------------:| -----:|
 | Daniel Kapellusch   | Chief Programmer and Architect |dkapellusch@email.arizona.edu |
@@ -22,7 +25,8 @@
 | Alex Frank | Programmer | franka1@email.arizona.edu |
 | Ryan Jicha | Programmer | rjicha@email.arizona.edu |
 
-###Benchmarking:
+### Benchmarking Team
+
 | Team Member   | Role              | Contact Information  |
 | ------------- |:-----------------:| -----:|
 | Arthur "AJ" Jicha | Management Liaison and Predictive Modeling |	ajicha@email.arizona.edu |
@@ -30,9 +34,10 @@
 | Erik Goodman | Benchmarking, Scaling, and Predictive Modeling |erkorivo@catworks.arizona.edu  |
 | Adam Soll | Benchmarking, Scaling, and Predictive Modeling | adamsoll@email.arizona.edu |
 
-###Documention:
+### Documentation Team
+
 | Team Member   | Role              | Contact Information  |
-| ------------- |:-----------------:| -----:|
+| ------------- |------------------:| -----:|
 | Xavier Ortega    | Web UI Development |ortegaxa@email.arizona.edu |
 | Philipp von Bieberstein   | Docker Development |pbieberstein@gmail.com |
 | Roy Zacharias | Bechmarking |Zachariasr@email.arizona.edu |
